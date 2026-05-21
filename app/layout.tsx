@@ -1,5 +1,13 @@
 import type { Metadata, Viewport } from 'next'
+import { Cairo } from 'next/font/google'
 import './globals.css'
+
+const cairo = Cairo({
+  subsets: ['arabic', 'latin'],
+  display: 'swap',
+  variable: '--font-arabic',
+  weight: ['400', '500', '600', '700', '800', '900'],
+})
 
 const siteUrl = 'https://saree3pos.vercel.app'
 const title = 'Saree3 Pos | نظام نقاط بيع حديث للمتاجر'
@@ -57,7 +65,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="ar" dir="rtl">
+    <html lang="ar" dir="rtl" className={cairo.variable}>
       <body>{children}</body>
     </html>
   )
