@@ -628,7 +628,7 @@ h3 {
 
 .iphone-17-frame {
   position: relative;
-  width: min(350px, 100%);
+  width: min(315px, 100%);
   padding: 12px;
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 52px;
@@ -690,14 +690,17 @@ h3 {
   z-index: 1;
   overflow: hidden;
   border-radius: 40px;
-  background: #0b1220;
+  background: linear-gradient(180deg, #f7f9fc, #eef2f7);
+  aspect-ratio: 9 / 18.8;
+  padding-top: 34px;
 }
 
 .iphone-screen img {
   display: block;
   width: 100%;
   height: auto;
-  max-height: 620px;
+  max-height: 100%;
+  margin: 0 auto;
   object-fit: contain;
   object-position: center top;
 }
@@ -1214,7 +1217,7 @@ h3 {
   }
 
   .iphone-17-frame {
-    width: min(310px, 100%);
+    width: min(286px, 100%);
     border-radius: 46px;
   }
 
