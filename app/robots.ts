@@ -6,6 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://saree-landing.vercel.app/sitemap.xml',
+    sitemap: 'https://saree3pos.vercel.app/sitemap.xml',
   }
 }
+
