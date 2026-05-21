@@ -32,7 +32,7 @@ body {
     radial-gradient(circle at 88% 4%, rgba(26, 189, 255, 0.14), transparent 24rem),
     linear-gradient(180deg, #fffaf2 0%, var(--bg) 42%, #ffffff 100%);
   color: var(--text);
-  font-family: var(--font-arabic), "Tahoma", sans-serif;
+  font-family: var(--font-arabic), "IBM Plex Sans Arabic", "IBM Plex Sans", "Tahoma", sans-serif;
   line-height: 1.75;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
@@ -53,7 +53,7 @@ input,
 textarea,
 select,
 summary {
-  font-family: var(--font-arabic), "Tahoma", sans-serif;
+  font-family: var(--font-arabic), "IBM Plex Sans Arabic", "IBM Plex Sans", "Tahoma", sans-serif;
 }
 
 a {
@@ -923,6 +923,61 @@ h3 {
     white;
 }
 
+.support-section {
+  padding-top: 32px;
+}
+
+.support-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: center;
+  padding: 30px;
+  border-radius: 32px;
+}
+
+.support-card p {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+.support-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.support-link {
+  display: grid;
+  gap: 6px;
+  padding: 20px;
+  border-radius: 22px;
+  color: white;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.support-link:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 38px rgba(20, 27, 43, 0.14);
+}
+
+.support-link span {
+  opacity: 0.82;
+  font-weight: 800;
+}
+
+.support-link strong {
+  font-size: 1.12rem;
+}
+
+.support-link.whatsapp {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.support-link.telegram {
+  background: linear-gradient(135deg, #38bdf8, #0284c7);
+}
+
 .download-meta {
   margin: 20px 0 24px;
 }
@@ -1040,6 +1095,10 @@ h3 {
     grid-template-columns: 1fr;
   }
 
+  .support-card {
+    grid-template-columns: 1fr;
+  }
+
   .steps {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -1110,6 +1169,10 @@ h3 {
     padding-top: 26px;
   }
 
+  .hero-logo {
+    display: none;
+  }
+
   h1 {
     font-size: 2.45rem;
   }
@@ -1123,6 +1186,7 @@ h3 {
   .kpi-row,
   .testimonials-grid,
   .trial-points,
+  .support-actions,
   .footer {
     grid-template-columns: 1fr;
   }

@@ -1,4 +1,5 @@
 import { navLinks } from '@/data/content'
+import { CONTACT } from '@/data/contact'
 import { DOWNLOAD } from '@/data/download'
 import { Logo } from './ui/Logo'
 
@@ -16,7 +17,7 @@ export function Navbar() {
         ))}
       </nav>
       <div className="nav-actions">
-        <a className="text-link" href="https://wa.me/" target="_blank" rel="noreferrer">
+        <a className="text-link" href={CONTACT.whatsappUrl} target="_blank" rel="noreferrer">
           تواصل واتساب
         </a>
         <a className="btn btn-primary" href={DOWNLOAD.url} download>

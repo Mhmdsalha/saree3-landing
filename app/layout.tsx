@@ -1,12 +1,12 @@
 import type { Metadata, Viewport } from 'next'
-import { Cairo } from 'next/font/google'
+import { IBM_Plex_Sans_Arabic } from 'next/font/google'
 import './globals.css'
 
-const cairo = Cairo({
+const ibmPlexArabic = IBM_Plex_Sans_Arabic({
   subsets: ['arabic', 'latin'],
   display: 'swap',
   variable: '--font-arabic',
-  weight: ['400', '500', '600', '700', '800', '900'],
+  weight: ['400', '500', '600', '700'],
 })
 
 const siteUrl = 'https://saree3pos.vercel.app'
@@ -65,7 +65,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="ar" dir="rtl" className={cairo.variable}>
+    <html lang="ar" dir="rtl" className={ibmPlexArabic.variable}>
       <body>{children}</body>
     </html>
   )

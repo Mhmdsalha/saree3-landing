@@ -1,4 +1,5 @@
 import { pricing } from '@/data/content'
+import { CONTACT } from '@/data/contact'
 import { SectionHeader } from './ui/SectionHeader'
 
 export function Pricing() {
@@ -15,7 +16,7 @@ export function Pricing() {
             <h3>{title}</h3>
             <strong>{price}</strong>
             <p>{text}</p>
-            <a className="btn btn-secondary" href="https://wa.me/" target="_blank" rel="noreferrer">اطلب السعر عبر واتساب</a>
+            <a className="btn btn-secondary" href={CONTACT.whatsappUrl} target="_blank" rel="noreferrer">اطلب السعر عبر واتساب</a>
           </article>
         ))}
       </div>

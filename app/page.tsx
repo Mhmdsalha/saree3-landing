@@ -16,6 +16,7 @@ import { SecurityPrivacy } from '@/components/SecurityPrivacy'
 import { TrustBadges } from '@/components/TrustBadges'
 import { Testimonials } from '@/components/Testimonials'
 import { TrialSection } from '@/components/TrialSection'
+import { SupportSection } from '@/components/SupportSection'
 
 export default function Home() {
   return (
@@ -37,6 +38,7 @@ export default function Home() {
         <Testimonials />
         <DownloadSection />
         <FAQ />
+        <SupportSection />
         <FinalCTA />
       </main>
       <Footer />

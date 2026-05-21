@@ -1,3 +1,4 @@
+import { CONTACT } from '@/data/contact'
 import { Logo } from './ui/Logo'
 
 export function Footer() {
@@ -5,7 +6,7 @@ export function Footer() {
     { href: '#features', label: 'المميزات' },
     { href: '#download', label: 'التحميل' },
     { href: '#faq', label: 'الأسئلة الشائعة' },
-    { href: 'https://wa.me/', label: 'الدعم' },
+    { href: CONTACT.whatsappUrl, label: 'الدعم' },
   ]
 
   return (
@@ -18,8 +19,8 @@ export function Footer() {
         {footerLinks.map((link) => <a key={link.href} href={link.href}>{link.label}</a>)}
       </nav>
       <div className="footer-contact">
-        <span>WhatsApp: قريبًا</span>
-        <span>Telegram: قريبًا</span>
+        <a href={CONTACT.whatsappUrl} target="_blank" rel="noreferrer">{CONTACT.whatsappLabel}</a>
+        <a href={CONTACT.telegramUrl} target="_blank" rel="noreferrer">{CONTACT.telegramLabel}</a>
       </div>
       <small>© 2026 سريع. جميع الحقوق محفوظة.</small>
     </footer>
