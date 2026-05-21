@@ -1,0 +1,33 @@
+import { DOWNLOAD } from '@/data/download'
+
+export function DownloadSection() {
+  return (
+    <section id="download" className="section-shell download-section">
+      <div className="download-card glass-card">
+        <div>
+          <span className="eyebrow">التحميل</span>
+          <h2>حمّل سريع لنظام Windows</h2>
+          <p>نسخة جاهزة للتثبيت على جهاز المتجر. لا يتم تحميل الملف تلقائيًا، يبدأ التحميل فقط عند الضغط على الزر.</p>
+          <div className="download-meta">
+            <span>الإصدار: {DOWNLOAD.version}</span>
+            <span>الحجم: {DOWNLOAD.size}</span>
+            <span>النظام: {DOWNLOAD.platform}</span>
+            <span>النوع: {DOWNLOAD.fileType}</span>
+            <span>آخر تحديث: {DOWNLOAD.updatedAt}</span>
+          </div>
+          <a className="btn btn-primary btn-large" href={DOWNLOAD.url} download>تحميل نسخة Windows</a>
+        </div>
+        <div className="install-steps">
+          <h3>خطوات التثبيت</h3>
+          <ol>
+            <li>حمّل الملف المضغوط</li>
+            <li>فك الضغط</li>
+            <li>شغّل ملف التثبيت</li>
+            <li>أكمل الإعداد الأولي</li>
+          </ol>
+          <p className="warning-note">قد يظهر تحذير Windows SmartScreen في النسخ التجريبية غير الموقعة. إذا حصلت على البرنامج من الموقع الرسمي، اضغط More info ثم Run anyway.</p>
+        </div>
+      </div>
+    </section>
+  )
+}
