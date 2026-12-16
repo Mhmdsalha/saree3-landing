@@ -20,7 +20,7 @@ export function Navbar() {
         <a className="text-link" href={CONTACT.whatsappUrl} target="_blank" rel="noreferrer">
           تواصل واتساب
         </a>
-        <a className="btn btn-primary" href={DOWNLOAD.url} download>
+        <a className="btn btn-primary" href={DOWNLOAD.url}>
           تحميل البرنامج
         </a>
       </div>

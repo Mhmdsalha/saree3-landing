@@ -1,3 +1,4 @@
+import { AISection } from '@/components/AISection'
 import { AnalyticsPreview } from '@/components/AnalyticsPreview'
 import { DownloadSection } from '@/components/DownloadSection'
 import { FAQ } from '@/components/FAQ'
@@ -28,6 +29,7 @@ export default function Home() {
         <TrialSection />
         <ProblemSolution />
         <Features />
+        <AISection />
         <Screenshots />
         <HowItWorks />
         <MobileScanner />

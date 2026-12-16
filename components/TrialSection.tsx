@@ -15,7 +15,7 @@ export function TrialSection() {
           <span>تشغيل محلي داخل المتجر</span>
           <span>تفعيل لاحق عند انتهاء التجربة</span>
         </div>
-        <a className="btn btn-primary" href={DOWNLOAD.url} download>
+        <a className="btn btn-primary" href={DOWNLOAD.url}>
           تحميل التجربة المجانية
         </a>
       </div>

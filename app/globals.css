@@ -1280,3 +1280,136 @@ h3 {
     transform: translateY(-10px) rotate(-0.35deg);
   }
 }
+
+/* الذكاء الاصطناعي */
+.ai-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.ai-intro > p {
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+.ai-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.ai-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-radius: 22px;
+  padding: 22px;
+}
+
+.ai-card h3 {
+  margin: 0;
+}
+
+.ai-card p {
+  margin: 0;
+  flex: 1;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.ai-card strong {
+  color: var(--primary-dark);
+  font-size: 0.92rem;
+}
+
+.ai-chat {
+  position: sticky;
+  top: 110px;
+  border-radius: var(--radius);
+  padding: 22px;
+}
+
+.ai-chat-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.ai-chat-head small {
+  margin-inline-start: auto;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.ai-messages {
+  display: grid;
+  gap: 16px;
+  padding-block: 18px;
+}
+
+.ai-pair {
+  display: grid;
+  gap: 8px;
+}
+
+.ai-question,
+.ai-answer {
+  margin: 0;
+  max-width: 88%;
+  padding: 12px 16px;
+  border-radius: 18px;
+  line-height: 1.8;
+}
+
+.ai-question {
+  justify-self: start;
+  background: var(--surface-soft);
+  font-weight: 700;
+}
+
+.ai-answer {
+  justify-self: end;
+  color: white;
+  background: linear-gradient(135deg, var(--secondary), #0e7490);
+  font-weight: 800;
+}
+
+.ai-note {
+  margin: 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+@media (max-width: 1020px) {
+  .ai-section {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-chat {
+    position: static;
+  }
+}
+
+@media (max-width: 680px) {
+  .ai-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-question,
+  .ai-answer {
+    max-width: 100%;
+  }
+}
+
+.release-link {
+  display: inline-block;
+  margin-inline-start: 16px;
+}
