@@ -2,7 +2,7 @@ import Image from 'next/image'
 import { DOWNLOAD } from '@/data/download'
 import { Logo } from './ui/Logo'
 
-const badges = ['تجربة مجانية 7 أيام', 'يعمل محليًا داخل المتجر', 'سكان باركود من الموبايل', 'تقارير وتحليلات ذكية']
+const badges = ['تجربة مجانية 7 أيام', 'اسأل بياناتك بالعربي', 'توقّع المخزون وتنبيهات ذكية', 'سكان باركود من الموبايل']
 
 export function Hero() {
   return (
@@ -12,10 +12,11 @@ export function Hero() {
         <span className="eyebrow">نظام نقاط بيع محلي للمتاجر</span>
         <h1>سريع — نظام نقاط بيع حديث للمتاجر</h1>
         <p>
-          أدر المبيعات، الفواتير، المخزون، المشتريات، المرتجعات، والتقارير من نظام محلي سريع وسهل الاستخدام.
+          أدر المبيعات، الفواتير، المخزون، المشتريات، المرتجعات، والتقارير من نظام محلي سريع وسهل الاستخدام،
+          واسأل بيانات متجرك بالعربي ليجيبك الذكاء الاصطناعي.
         </p>
         <div className="hero-actions">
-          <a className="btn btn-primary" href={DOWNLOAD.url} download>
+          <a className="btn btn-primary" href={DOWNLOAD.url}>
             تحميل نسخة Windows
           </a>
           <a className="btn btn-secondary" href="#features">
