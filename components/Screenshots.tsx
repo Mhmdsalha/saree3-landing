@@ -7,17 +7,20 @@ export function Screenshots() {
     <section id="screenshots" className="section-shell">
       <SectionHeader
         eyebrow="صور النظام"
-        title="واجهة واضحة من أول تشغيل"
-        text="هذه المعاينات مأخوذة من تصميم سريع ويمكن استبدالها لاحقًا بصور إنتاجية من مجلد public/screenshots."
+        title="صور حقيقية من البرنامج"
+        text="لقطات من متجر تجريبي فيه 300 منتج و120 يوماً من المبيعات، تبدأ بميزات الذكاء الاصطناعي والتقارير الجديدة."
       />
       <div className="screens-grid">
-        {screenshots.map((shot) => (
-          <figure className={`screenshot-card screenshot-${shot.variant} glass-card hover-lift`} key={shot.title}>
+        {screenshots.map((shot, index) => (
+          <figure className={`screenshot-card glass-card hover-lift${'wide' in shot ? ' screenshot-wide' : ''}`} key={shot.title}>
             <div className="shot-frame">
-              <Image src={shot.src} alt={shot.title} width={1200} height={675} />
+              <Image src={shot.src} alt={shot.title} width={shot.width} height={shot.height} sizes={index === 0 || 'wide' in shot ? "(max-width: 1240px) 100vw, 1200px" : "(max-width: 1020px) 100vw, 600px"} />
             </div>
             <figcaption>
-              <strong>{shot.title}</strong>
+              <strong>
+                {shot.title}
+                {'tag' in shot ? <em className="shot-tag">{shot.tag}</em> : null}
+              </strong>
               <span>{shot.caption}</span>
             </figcaption>
           </figure>
